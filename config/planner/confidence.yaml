@@ -1,7 +1,7 @@
 planner_name: confidence
 type: confidence
 radius: 0.5 # action space radius in meters
-init_pose: [[0, 0, 1, 0], [-1, 0, 0, 0], [0, -1, 0, 0], [0, 0, 0, 1]] # opencv camera in world coordiante
+init_pose: [[0, 0, 1, -5.02], [-1, 0, 0, 0], [0, -1, 0, -2.72], [0, 0, 0, 1]] # opencv camera in world coordiante
 robot_size: 0.3
 
 ### sampling related
